@@ -2,7 +2,7 @@
 
 Software Developer at **HP Inc**, Bangalore.
 
-I have 99 problems, and most of them start with "I have an idea!" I love coding, designing, and turning random thoughts into projects that somehow become bigger than originally planned. Also, apparently, a button can't just be a button; it has to look good too.
+I have 99 problems, and most of them start with "I have an idea!" I love coding, designing, and turning random thoughts into projects that somehow become bigger than originally planned. Also, apparently, a button can't just be a button, it has to look good too.
 
 **Portfolio:** [rajbishaw.vercel.app](https://rajbishaw.vercel.app). Look inside the things I've built, explained for engineers or for my parents.
 
